@@ -19,7 +19,7 @@ Install-Package jabuticaba
 ```bash
 dotnet add package jabuticaba 
 ```
-Requerimento mínimo: **.NET 10.0**.
+Requerimento mínimo: **.NET 10.0**. O pacote inclui versões para .NET 10 e .NET 11.
 
 ## Exemplo
 
