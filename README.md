@@ -28,6 +28,11 @@ Requerimento mínimo: **.NET 10.0**. O pacote inclui versões para .NET 10 e .NE
 Cnpj cnpj = "02.055.097/0001-65";
 Console.WriteLine(cnpj.EValido);
 // true
+
+// Também aceita o CNPJ alfanumérico
+Cnpj alfanumerico = "12.ABC.345/01DE-35";
+Console.WriteLine(alfanumerico.EValido);
+// true
 ```
  
 ## Benchmark

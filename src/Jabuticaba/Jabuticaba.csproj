@@ -18,6 +18,8 @@
 		<PackageTags>cnpj-validador cnpj cpf cpf-validador brazilian-helpersbrazilian-validators validator</PackageTags>
 		<PackageReleaseNotes>
 			- Suporte ao .NET 10 e ao .NET 11.
+			- Suporte ao CNPJ alfanumérico.
+			- CNPJ composto apenas por zeros passa a ser inválido.
 			- Remoção de todos os tipos que não são CPF ou CNPJ.
 		</PackageReleaseNotes>
 	</PropertyGroup>

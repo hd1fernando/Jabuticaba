@@ -54,13 +54,13 @@ namespace JabuticabaTests
         }
 
         [Fact]
-        public void DeveSerInvalidoQuandoCnpjContarValorNaoNumerico()
+        public void DeveSerInvalidoQuandoCnpjContiverCaractereNaoPermitido()
         {
             Cnpj cnpj = "2.055.097/0001-6a";
 
             cnpj.EValido.Should().BeFalse();
             cnpj.Erro.Should()
-                .BeEquivalentTo("Um CNPJ deve conter apenas números. O valor 'a' foi encontrado na posição '17'. Cpf informado: 2.055.097/0001-6a");
+                .BeEquivalentTo("Um CNPJ deve conter apenas números e letras maiúsculas. O valor 'a' foi encontrado na posição '17'. CNPJ informado: 2.055.097/0001-6a");
         }
 
         [Fact]
@@ -112,6 +112,60 @@ namespace JabuticabaTests
             cnpj.EValido.Should().BeFalse();
             cnpj.Erro.Should()
                 .BeEquivalentTo("O CNPJ não pode ser nulo.");
+        }
+
+        // Casos publicados pela Receita Federal no código de referência do CNPJ alfanumérico.
+        [Theory]
+        [InlineData("12.ABC.345/01DE-35")]
+        [InlineData("12ABC34501DE35")]
+        [InlineData("1345C3A5000106")]
+        [InlineData("R55231B3000757")]
+        [InlineData("ABCDEFGHIJKL80")]
+        [InlineData("90.021.382/0001-22")]
+        [InlineData("90.025.255/0001-00")]
+        [InlineData("90.024.420/0001-09")]
+        [InlineData("00000000000191")]
+        public void DeveSerValidoConformeReceitaFederal(string valor)
+        {
+            Cnpj cnpj = valor;
+
+            cnpj.EValido.Should().BeTrue();
+            cnpj.Erro.Should().BeNull();
+            cnpj.ToString().Should().Be(valor);
+        }
+
+        [Theory]
+        [InlineData("")]
+        [InlineData("'!@#$%&*-_=+^~")]
+        [InlineData("$0123456789ABC")]
+        [InlineData("0123456?789ABC")]
+        [InlineData("0123456789ABC#")]
+        [InlineData("12.ABc.345/01DE-35")]
+        [InlineData("1345c3A5000106")]
+        [InlineData("R55231B3000700")]
+        [InlineData("ABCDEFGHIJKL81")]
+        [InlineData("0000000000019")]
+        [InlineData("000000000001911")]
+        [InlineData("00000000000192")]
+        [InlineData("00000000000000")]
+        [InlineData("00.000.000/0000-00")]
+        public void DeveSerInvalidoConformeReceitaFederal(string valor)
+        {
+            Cnpj cnpj = valor;
+
+            cnpj.EValido.Should().BeFalse();
+            cnpj.Erro.Should().NotBeNullOrEmpty();
+        }
+
+        [Theory]
+        [InlineData("0000000000019L")]
+        [InlineData("000000000001P1")]
+        public void DeveSerInvalidoQuandoDigitoVerificadorNaoForNumerico(string valor)
+        {
+            Cnpj cnpj = valor;
+
+            cnpj.EValido.Should().BeFalse();
+            cnpj.Erro.Should().Be("Os dígitos verificadores do CNPJ devem ser numéricos.");
         }
     }
 }

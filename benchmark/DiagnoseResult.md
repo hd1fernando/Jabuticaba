@@ -1,170 +1,148 @@
 ``` bash
 
 // * Detailed results *
-CpfBenchmarkDiagnoser.ObterCpf: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 68.766 ns, StdErr = 0.973 ns (1.42%), N = 99, StdDev = 9.682 ns
-Min = 52.719 ns, Q1 = 60.955 ns, Median = 67.510 ns, Q3 = 75.915 ns, Max = 99.014 ns
-IQR = 14.960 ns, LowerFence = 38.516 ns, UpperFence = 98.355 ns
-ConfidenceInterval = [65.465 ns; 72.068 ns] (CI 99.9%), Margin = 3.301 ns (4.80% of Mean)
-Skewness = 0.62, Kurtosis = 2.89, MValue = 2.69
+CpfBenchmarkDiagnoser.ObterCpf: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 61.921 ns, StdErr = 0.558 ns (0.90%), N = 93, StdDev = 5.377 ns
+Min = 53.808 ns, Q1 = 57.586 ns, Median = 61.175 ns, Q3 = 64.873 ns, Max = 78.298 ns
+IQR = 7.287 ns, LowerFence = 46.656 ns, UpperFence = 75.803 ns
+ConfidenceInterval = [60.026 ns; 63.817 ns] (CI 99.9%), Margin = 1.896 ns (3.06% of Mean)
+Skewness = 0.7, Kurtosis = 3.08, MValue = 3.45
 -------------------- Histogram --------------------
-[49.971 ns ; 54.467 ns) | @@
-[54.467 ns ; 60.140 ns) | @@@@@@@@@@@@@@@@@
-[60.140 ns ; 65.634 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@
-[65.634 ns ; 71.814 ns) | @@@@@@@@@@@@@@@@@@@@@
-[71.814 ns ; 75.531 ns) | @@@@@@@
-[75.531 ns ; 81.025 ns) | @@@@@@@@@@@@@@@@
-[81.025 ns ; 87.109 ns) | @@@@@@@@
-[87.109 ns ; 92.603 ns) | 
-[92.603 ns ; 99.661 ns) | @@
+[52.250 ns ; 54.860 ns) | @@@
+[54.860 ns ; 57.976 ns) | @@@@@@@@@@@@@@@@@@@@@@@@
+[57.976 ns ; 59.377 ns) | @@@@@
+[59.377 ns ; 62.492 ns) | @@@@@@@@@@@@@@@@@@@@@@@@
+[62.492 ns ; 65.651 ns) | @@@@@@@@@@@@@@@@@@
+[65.651 ns ; 68.330 ns) | @@@@@@
+[68.330 ns ; 71.445 ns) | @@@@@@@@@
+[71.445 ns ; 75.029 ns) | @@
+[75.029 ns ; 79.015 ns) | @@
 ---------------------------------------------------
 
-CpfBenchmarkDiagnoser.CpfApenasDigitosRepetidos: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 84.067 ns, StdErr = 2.152 ns (2.56%), N = 94, StdDev = 20.868 ns
-Min = 56.133 ns, Q1 = 69.805 ns, Median = 77.360 ns, Q3 = 93.111 ns, Max = 140.345 ns
-IQR = 23.306 ns, LowerFence = 34.846 ns, UpperFence = 128.071 ns
-ConfidenceInterval = [76.753 ns; 91.381 ns] (CI 99.9%), Margin = 7.314 ns (8.70% of Mean)
-Skewness = 1.1, Kurtosis = 3.46, MValue = 2.39
+CpfBenchmarkDiagnoser.CpfApenasDigitosRepetidos: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 62.443 ns, StdErr = 0.460 ns (0.74%), N = 89, StdDev = 4.340 ns
+Min = 56.718 ns, Q1 = 58.887 ns, Median = 61.506 ns, Q3 = 65.291 ns, Max = 76.873 ns
+IQR = 6.404 ns, LowerFence = 49.280 ns, UpperFence = 74.898 ns
+ConfidenceInterval = [60.877 ns; 64.009 ns] (CI 99.9%), Margin = 1.566 ns (2.51% of Mean)
+Skewness = 1.04, Kurtosis = 3.68, MValue = 2.42
 -------------------- Histogram --------------------
-[ 55.455 ns ;  69.003 ns) | @@@@@@@@@@@@@@@@@@@
-[ 69.003 ns ;  81.051 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[ 81.051 ns ;  94.002 ns) | @@@@@@@@@@@@@@@@@
-[ 94.002 ns ; 107.275 ns) | @@@@@@@@@@
-[107.275 ns ; 120.556 ns) | @@@@@@
-[120.556 ns ; 130.812 ns) | 
-[130.812 ns ; 142.860 ns) | @@@@@@
+[55.442 ns ; 57.301 ns) | @
+[57.301 ns ; 60.341 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[60.341 ns ; 62.893 ns) | @@@@@@@@@@@@@@@@@@@@
+[62.893 ns ; 66.342 ns) | @@@@@@@@@@@@@@@@@@@@
+[66.342 ns ; 69.067 ns) | @@@@@@@
+[69.067 ns ; 72.476 ns) | @@@@@
+[72.476 ns ; 74.748 ns) | 
+[74.748 ns ; 77.299 ns) | @@
 ---------------------------------------------------
 
-CpfBenchmarkDiagnoser.CpfTamanhoMenorDoQue11Digitos: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 84.496 ns, StdErr = 0.930 ns (1.10%), N = 92, StdDev = 8.924 ns
-Min = 67.771 ns, Q1 = 77.110 ns, Median = 84.666 ns, Q3 = 90.514 ns, Max = 110.033 ns
-IQR = 13.404 ns, LowerFence = 57.004 ns, UpperFence = 110.620 ns
-ConfidenceInterval = [81.332 ns; 87.660 ns] (CI 99.9%), Margin = 3.164 ns (3.74% of Mean)
-Skewness = 0.28, Kurtosis = 2.81, MValue = 3.22
+CpfBenchmarkDiagnoser.CpfPrimeiroDigitoInvalido: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 79.685 ns, StdErr = 0.463 ns (0.58%), N = 41, StdDev = 2.963 ns
+Min = 75.446 ns, Q1 = 77.552 ns, Median = 79.000 ns, Q3 = 81.011 ns, Max = 87.084 ns
+IQR = 3.459 ns, LowerFence = 72.363 ns, UpperFence = 86.199 ns
+ConfidenceInterval = [78.042 ns; 81.329 ns] (CI 99.9%), Margin = 1.643 ns (2.06% of Mean)
+Skewness = 0.92, Kurtosis = 2.99, MValue = 2
 -------------------- Histogram --------------------
-[ 65.176 ns ;  68.143 ns) | @
-[ 68.143 ns ;  74.106 ns) | @@@@@@@@@@@
-[ 74.106 ns ;  79.296 ns) | @@@@@@@@@@@@@@@@@@
-[ 79.296 ns ;  82.415 ns) | @@@@@@
-[ 82.415 ns ;  87.405 ns) | @@@@@@@@@@@@@@@@@@@@
-[ 87.405 ns ;  92.594 ns) | @@@@@@@@@@@@@@@@@@@@@@@
-[ 92.594 ns ;  97.906 ns) | @@@@@@@@@
-[ 97.906 ns ; 104.896 ns) | @
-[104.896 ns ; 110.085 ns) | @@@
+[74.318 ns ; 76.297 ns) | @
+[76.297 ns ; 78.553 ns) | @@@@@@@@@@@@@@@@@@
+[78.553 ns ; 81.091 ns) | @@@@@@@@@@@@@
+[81.091 ns ; 82.748 ns) | @@
+[82.748 ns ; 85.542 ns) | @@@@
+[85.542 ns ; 88.212 ns) | @@@
 ---------------------------------------------------
 
-CpfBenchmarkDiagnoser.CpfTamanhoMaiorDoQue11Digitos: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 91.540 ns, StdErr = 1.065 ns (1.16%), N = 94, StdDev = 10.324 ns
-Min = 76.207 ns, Q1 = 82.659 ns, Median = 90.662 ns, Q3 = 98.152 ns, Max = 117.203 ns
-IQR = 15.492 ns, LowerFence = 59.421 ns, UpperFence = 121.390 ns
-ConfidenceInterval = [87.922 ns; 95.159 ns] (CI 99.9%), Margin = 3.618 ns (3.95% of Mean)
-Skewness = 0.59, Kurtosis = 2.73, MValue = 3.83
+CpfBenchmarkDiagnoser.CpfSegundoDigitoInvalido: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 87.903 ns, StdErr = 0.732 ns (0.83%), N = 91, StdDev = 6.981 ns
+Min = 77.887 ns, Q1 = 82.889 ns, Median = 84.282 ns, Q3 = 91.724 ns, Max = 109.657 ns
+IQR = 8.834 ns, LowerFence = 69.637 ns, UpperFence = 104.975 ns
+ConfidenceInterval = [85.413 ns; 90.393 ns] (CI 99.9%), Margin = 2.490 ns (2.83% of Mean)
+Skewness = 1.13, Kurtosis = 3.45, MValue = 2.74
 -------------------- Histogram --------------------
-[ 73.227 ns ;  77.029 ns) | @@@
-[ 77.029 ns ;  82.989 ns) | @@@@@@@@@@@@@@@@@@@@@@@
-[ 82.989 ns ;  86.145 ns) | @@@@
-[ 86.145 ns ;  92.105 ns) | @@@@@@@@@@@@@@@@@@@@@@@
-[ 92.105 ns ;  98.575 ns) | @@@@@@@@@@@@@@@@@@@@@@
-[ 98.575 ns ; 105.887 ns) | @@@@@@@@@@@
-[105.887 ns ; 113.105 ns) | @@@
-[113.105 ns ; 120.183 ns) | @@@@@
+[ 75.850 ns ;  80.356 ns) | @@@
+[ 80.356 ns ;  84.430 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[ 84.430 ns ;  86.454 ns) | @@@
+[ 86.454 ns ;  90.529 ns) | @@@@@@@@@@@@@@@
+[ 90.529 ns ;  94.955 ns) | @@@@@@@@@@@
+[ 94.955 ns ;  98.572 ns) | @@
+[ 98.572 ns ; 102.646 ns) | @@@@@@@@@
+[102.646 ns ; 105.694 ns) | 
+[105.694 ns ; 109.768 ns) | @@@
 ---------------------------------------------------
 
-CpfBenchmarkDiagnoser.CpfPrimeiroDigitoInvalido: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 91.888 ns, StdErr = 1.283 ns (1.40%), N = 96, StdDev = 12.574 ns
-Min = 65.714 ns, Q1 = 84.575 ns, Median = 90.553 ns, Q3 = 100.779 ns, Max = 120.284 ns
-IQR = 16.203 ns, LowerFence = 60.270 ns, UpperFence = 125.084 ns
-ConfidenceInterval = [87.530 ns; 96.246 ns] (CI 99.9%), Margin = 4.358 ns (4.74% of Mean)
-Skewness = -0.09, Kurtosis = 2.42, MValue = 3.31
+CpfBenchmarkDiagnoser.CpfTamanhoMenorDoQue11Digitos: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 90.393 ns, StdErr = 0.431 ns (0.48%), N = 16, StdDev = 1.723 ns
+Min = 88.060 ns, Q1 = 88.945 ns, Median = 89.904 ns, Q3 = 91.591 ns, Max = 94.268 ns
+IQR = 2.646 ns, LowerFence = 84.976 ns, UpperFence = 95.560 ns
+ConfidenceInterval = [88.638 ns; 92.147 ns] (CI 99.9%), Margin = 1.754 ns (1.94% of Mean)
+Skewness = 0.52, Kurtosis = 2.26, MValue = 2
 -------------------- Histogram --------------------
-[ 62.109 ns ;  67.365 ns) | @@
-[ 67.365 ns ;  74.573 ns) | @@@@@@@@@@
-[ 74.573 ns ;  77.818 ns) | @
-[ 77.818 ns ;  83.893 ns) | @@@@@@@@
-[ 83.893 ns ;  91.102 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[ 91.102 ns ; 100.029 ns) | @@@@@@@@@@@@@@@@@@@@@
-[100.029 ns ; 104.138 ns) | @@@@@@
-[104.138 ns ; 113.219 ns) | @@@@@@@@@@@@@@@@
-[113.219 ns ; 120.428 ns) | @@@
+[87.912 ns ; 90.866 ns) | @@@@@@@@@
+[90.866 ns ; 95.166 ns) | @@@@@@@
 ---------------------------------------------------
 
-CpfBenchmarkDiagnoser.CpfContendoValorNaoNumerico: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 100.663 ns, StdErr = 1.882 ns (1.87%), N = 94, StdDev = 18.243 ns
-Min = 75.650 ns, Q1 = 87.059 ns, Median = 98.994 ns, Q3 = 111.556 ns, Max = 150.414 ns
-IQR = 24.496 ns, LowerFence = 50.315 ns, UpperFence = 148.300 ns
-ConfidenceInterval = [94.269 ns; 107.057 ns] (CI 99.9%), Margin = 6.394 ns (6.35% of Mean)
-Skewness = 0.65, Kurtosis = 2.78, MValue = 2.86
+CpfBenchmarkDiagnoser.CpfTamanhoMaiorDoQue11Digitos: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 97.386 ns, StdErr = 0.486 ns (0.50%), N = 18, StdDev = 2.064 ns
+Min = 93.664 ns, Q1 = 96.071 ns, Median = 97.606 ns, Q3 = 98.412 ns, Max = 101.702 ns
+IQR = 2.341 ns, LowerFence = 92.559 ns, UpperFence = 101.923 ns
+ConfidenceInterval = [95.457 ns; 99.315 ns] (CI 99.9%), Margin = 1.929 ns (1.98% of Mean)
+Skewness = 0.05, Kurtosis = 2.53, MValue = 2
 -------------------- Histogram --------------------
-[ 74.725 ns ;  85.257 ns) | @@@@@@@@@@@@@@@@@@@@@@
-[ 85.257 ns ;  94.660 ns) | @@@@@@@@@@@@@
-[ 94.660 ns ; 105.192 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[105.192 ns ; 116.272 ns) | @@@@@@@@@@@@@
-[116.272 ns ; 124.587 ns) | @@@
-[124.587 ns ; 136.312 ns) | @@@@@@@@
-[136.312 ns ; 146.844 ns) | @@@@
-[146.844 ns ; 155.680 ns) | @
+[92.631 ns ;  95.050 ns) | @@
+[95.050 ns ;  98.909 ns) | @@@@@@@@@@@@@
+[98.909 ns ; 101.799 ns) | @@@
 ---------------------------------------------------
 
-CpfBenchmarkDiagnoser.CpfSegundoDigitoInvalido: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 119.655 ns, StdErr = 3.587 ns (3.00%), N = 95, StdDev = 34.962 ns
-Min = 74.383 ns, Q1 = 89.873 ns, Median = 116.942 ns, Q3 = 140.900 ns, Max = 221.221 ns
-IQR = 51.027 ns, LowerFence = 13.332 ns, UpperFence = 217.441 ns
-ConfidenceInterval = [107.469 ns; 131.840 ns] (CI 99.9%), Margin = 12.185 ns (10.18% of Mean)
-Skewness = 0.68, Kurtosis = 2.64, MValue = 3.38
+CpfBenchmarkDiagnoser.CpfContendoValorNaoNumerico: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 109.392 ns, StdErr = 0.619 ns (0.57%), N = 36, StdDev = 3.716 ns
+Min = 101.956 ns, Q1 = 106.885 ns, Median = 108.225 ns, Q3 = 112.265 ns, Max = 116.716 ns
+IQR = 5.380 ns, LowerFence = 98.816 ns, UpperFence = 120.334 ns
+ConfidenceInterval = [107.168 ns; 111.617 ns] (CI 99.9%), Margin = 2.224 ns (2.03% of Mean)
+Skewness = 0.26, Kurtosis = 2, MValue = 2.4
 -------------------- Histogram --------------------
-[ 74.067 ns ;  94.181 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[ 94.181 ns ; 116.703 ns) | @@@@@@@@@@@@@@@@@
-[116.703 ns ; 136.816 ns) | @@@@@@@@@@@@@@@@@@@@
-[136.816 ns ; 162.238 ns) | @@@@@@@@@@@@@
-[162.238 ns ; 182.352 ns) | @@@@@@@@@@
-[182.352 ns ; 204.261 ns) | @@@@
-[204.261 ns ; 211.164 ns) | 
-[211.164 ns ; 231.278 ns) | @
+[101.854 ns ; 105.015 ns) | @@
+[105.015 ns ; 107.969 ns) | @@@@@@@@@@@@@@@
+[107.969 ns ; 111.229 ns) | @@@@@@
+[111.229 ns ; 114.184 ns) | @@@@@@@@@
+[114.184 ns ; 117.120 ns) | @@@@
 ---------------------------------------------------
 
 // * Summary *
 
 BenchmarkDotNet v0.15.8, Linux Manjaro Linux
-11th Gen Intel Core i5-1135G7 2.40GHz (Max: 955.30GHz), 1 CPU, 8 logical and 4 physical cores
-.NET SDK 10.0.112
-  [Host]     : .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4
-  DefaultJob : .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4
+11th Gen Intel Core i5-1135G7 2.40GHz (Max: 1,825.47GHz), 1 CPU, 8 logical and 4 physical cores
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 42.42.42.42424), X64 RyuJIT x86-64-v4
 
+Toolchain=InProcessEmitToolchain  
 
-| Method                        | Mean      | Error     | StdDev    | Median    | Rank | Gen0   | Allocated |
-|------------------------------ |----------:|----------:|----------:|----------:|-----:|-------:|----------:|
-| ObterCpf                      |  68.77 ns |  3.301 ns |  9.682 ns |  67.51 ns |    1 |      - |         - |
-| CpfApenasDigitosRepetidos     |  84.07 ns |  7.314 ns | 20.868 ns |  77.36 ns |    2 |      - |         - |
-| CpfTamanhoMenorDoQue11Digitos |  84.50 ns |  3.164 ns |  8.924 ns |  84.67 ns |    2 | 0.0305 |     128 B |
-| CpfTamanhoMaiorDoQue11Digitos |  91.54 ns |  3.618 ns | 10.324 ns |  90.66 ns |    2 | 0.0324 |     136 B |
-| CpfPrimeiroDigitoInvalido     |  91.89 ns |  4.358 ns | 12.574 ns |  90.55 ns |    2 | 0.0210 |      88 B |
-| CpfContendoValorNaoNumerico   | 100.66 ns |  6.394 ns | 18.243 ns |  98.99 ns |    2 | 0.0573 |     240 B |
-| CpfSegundoDigitoInvalido      | 119.65 ns | 12.185 ns | 34.962 ns | 116.94 ns |    2 | 0.0210 |      88 B |
+| Method                        | Mean      | Error    | StdDev   | Median    | Rank | Gen0   | Allocated |
+|------------------------------ |----------:|---------:|---------:|----------:|-----:|-------:|----------:|
+| ObterCpf                      |  61.92 ns | 1.896 ns | 5.377 ns |  61.17 ns |    1 |      - |         - |
+| CpfApenasDigitosRepetidos     |  62.44 ns | 1.566 ns | 4.340 ns |  61.51 ns |    1 |      - |         - |
+| CpfPrimeiroDigitoInvalido     |  79.69 ns | 1.643 ns | 2.963 ns |  79.00 ns |    2 | 0.0210 |      88 B |
+| CpfSegundoDigitoInvalido      |  87.90 ns | 2.490 ns | 6.981 ns |  84.28 ns |    3 | 0.0210 |      88 B |
+| CpfTamanhoMenorDoQue11Digitos |  90.39 ns | 1.754 ns | 1.723 ns |  89.90 ns |    3 | 0.0305 |     128 B |
+| CpfTamanhoMaiorDoQue11Digitos |  97.39 ns | 1.929 ns | 2.064 ns |  97.61 ns |    4 | 0.0324 |     136 B |
+| CpfContendoValorNaoNumerico   | 109.39 ns | 2.224 ns | 3.716 ns | 108.22 ns |    5 | 0.0572 |     240 B |
 
 // * Warnings *
 MultimodalDistribution
-  CpfBenchmarkDiagnoser.CpfTamanhoMenorDoQue11Digitos: Default -> It seems that the distribution is bimodal (mValue = 3.22)
-  CpfBenchmarkDiagnoser.CpfTamanhoMaiorDoQue11Digitos: Default -> It seems that the distribution is bimodal (mValue = 3.83)
-  CpfBenchmarkDiagnoser.CpfPrimeiroDigitoInvalido: Default     -> It seems that the distribution is bimodal (mValue = 3.31)
-  CpfBenchmarkDiagnoser.CpfContendoValorNaoNumerico: Default   -> It seems that the distribution can have several modes (mValue = 2.86)
-  CpfBenchmarkDiagnoser.CpfSegundoDigitoInvalido: Default      -> It seems that the distribution is bimodal (mValue = 3.38)
+  CpfBenchmarkDiagnoser.ObterCpf: Toolchain=InProcessEmitToolchain -> It seems that the distribution is bimodal (mValue = 3.45)
 
 // * Hints *
 Outliers
-  CpfBenchmarkDiagnoser.ObterCpf: Default                      -> 1 outlier  was  removed (106.02 ns)
-  CpfBenchmarkDiagnoser.CpfApenasDigitosRepetidos: Default     -> 6 outliers were removed (156.57 ns..247.61 ns)
-  CpfBenchmarkDiagnoser.CpfTamanhoMenorDoQue11Digitos: Default -> 8 outliers were removed (117.10 ns..141.28 ns)
-  CpfBenchmarkDiagnoser.CpfTamanhoMaiorDoQue11Digitos: Default -> 6 outliers were removed (127.64 ns..209.95 ns)
-  CpfBenchmarkDiagnoser.CpfPrimeiroDigitoInvalido: Default     -> 4 outliers were removed (138.12 ns..166.71 ns)
-  CpfBenchmarkDiagnoser.CpfContendoValorNaoNumerico: Default   -> 6 outliers were removed (156.66 ns..176.04 ns)
-  CpfBenchmarkDiagnoser.CpfSegundoDigitoInvalido: Default      -> 5 outliers were removed (264.78 ns..339.35 ns)
+  CpfBenchmarkDiagnoser.ObterCpf: Toolchain=InProcessEmitToolchain                      -> 7 outliers were removed (83.05 ns..125.69 ns)
+  CpfBenchmarkDiagnoser.CpfApenasDigitosRepetidos: Toolchain=InProcessEmitToolchain     -> 11 outliers were removed (85.71 ns..126.50 ns)
+  CpfBenchmarkDiagnoser.CpfPrimeiroDigitoInvalido: Toolchain=InProcessEmitToolchain     -> 3 outliers were removed (91.11 ns..94.93 ns)
+  CpfBenchmarkDiagnoser.CpfSegundoDigitoInvalido: Toolchain=InProcessEmitToolchain      -> 9 outliers were removed (113.77 ns..174.81 ns)
+  CpfBenchmarkDiagnoser.CpfTamanhoMaiorDoQue11Digitos: Toolchain=InProcessEmitToolchain -> 1 outlier  was  removed (108.28 ns)
 
 // * Legends *
   Mean      : Arithmetic mean of all measurements
@@ -175,186 +153,201 @@ Outliers
   Gen0      : GC Generation 0 collects per 1000 operations
   Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
   1 ns      : 1 Nanosecond (0.000000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:06:27 (387.46 sec), executed benchmarks: 7
+
+Global total time: 00:06:27 (387.77 sec), executed benchmarks: 7
+// * Artifacts cleanup *
+Artifacts cleanup is finished
 
 // * Detailed results *
-CnpjBenchmarkDiagnoser.CnpjSemMascara: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 68.918 ns, StdErr = 1.383 ns (2.01%), N = 99, StdDev = 13.764 ns
-Min = 52.171 ns, Q1 = 56.712 ns, Median = 67.180 ns, Q3 = 77.833 ns, Max = 109.316 ns
-IQR = 21.121 ns, LowerFence = 25.031 ns, UpperFence = 109.514 ns
-ConfidenceInterval = [64.225 ns; 73.611 ns] (CI 99.9%), Margin = 4.693 ns (6.81% of Mean)
-Skewness = 0.83, Kurtosis = 3.19, MValue = 2.27
+CnpjBenchmarkDiagnoser.CnpjSemMascara: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 29.195 ns, StdErr = 0.149 ns (0.51%), N = 14, StdDev = 0.557 ns
+Min = 28.546 ns, Q1 = 28.753 ns, Median = 28.958 ns, Q3 = 29.566 ns, Max = 30.276 ns
+IQR = 0.812 ns, LowerFence = 27.535 ns, UpperFence = 30.784 ns
+ConfidenceInterval = [28.566 ns; 29.823 ns] (CI 99.9%), Margin = 0.628 ns (2.15% of Mean)
+Skewness = 0.6, Kurtosis = 1.79, MValue = 2
 -------------------- Histogram --------------------
-[ 52.070 ns ;  59.880 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[ 59.880 ns ;  69.905 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[ 69.905 ns ;  80.101 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@
-[ 80.101 ns ;  90.121 ns) | @@@@@@@@@
-[ 90.121 ns ;  93.526 ns) | 
-[ 93.526 ns ; 102.687 ns) | @@@@
-[102.687 ns ; 110.497 ns) | @@@
+[28.485 ns ; 29.091 ns) | @@@@@@@@
+[29.091 ns ; 30.579 ns) | @@@@@@
 ---------------------------------------------------
 
-CnpjBenchmarkDiagnoser.ObterCnpj: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 72.075 ns, StdErr = 0.959 ns (1.33%), N = 100, StdDev = 9.586 ns
-Min = 56.163 ns, Q1 = 63.550 ns, Median = 72.736 ns, Q3 = 80.361 ns, Max = 92.875 ns
-IQR = 16.811 ns, LowerFence = 38.333 ns, UpperFence = 105.578 ns
-ConfidenceInterval = [68.824 ns; 75.326 ns] (CI 99.9%), Margin = 3.251 ns (4.51% of Mean)
-Skewness = 0, Kurtosis = 1.75, MValue = 3.27
+CnpjBenchmarkDiagnoser.CnpjAlfanumericoSemMascara: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 31.820 ns, StdErr = 0.162 ns (0.51%), N = 15, StdDev = 0.628 ns
+Min = 30.885 ns, Q1 = 31.250 ns, Median = 31.870 ns, Q3 = 32.233 ns, Max = 32.832 ns
+IQR = 0.983 ns, LowerFence = 29.775 ns, UpperFence = 33.708 ns
+ConfidenceInterval = [31.149 ns; 32.492 ns] (CI 99.9%), Margin = 0.672 ns (2.11% of Mean)
+Skewness = 0.13, Kurtosis = 1.53, MValue = 2
 -------------------- Histogram --------------------
-[53.453 ns ; 59.376 ns) | @@@@@@@@@@@
-[59.376 ns ; 64.797 ns) | @@@@@@@@@@@@@@@@@@@@@@
-[64.797 ns ; 70.222 ns) | @@@@@@@@
-[70.222 ns ; 76.443 ns) | @@@@@@@@@@@@@@@@@@@
-[76.443 ns ; 81.864 ns) | @@@@@@@@@@@@@@@@@@@@@@
-[81.864 ns ; 87.637 ns) | @@@@@@@@@@@@@@@@
-[87.637 ns ; 93.609 ns) | @@
+[30.791 ns ; 31.460 ns) | @@@@@@
+[31.460 ns ; 32.401 ns) | @@@@@@
+[32.401 ns ; 33.166 ns) | @@@
 ---------------------------------------------------
 
-CnpjBenchmarkDiagnoser.CnpjMenorDoQue14Digitos: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 81.547 ns, StdErr = 0.478 ns (0.59%), N = 41, StdDev = 3.060 ns
-Min = 77.339 ns, Q1 = 78.906 ns, Median = 81.366 ns, Q3 = 83.649 ns, Max = 89.356 ns
-IQR = 4.743 ns, LowerFence = 71.792 ns, UpperFence = 90.763 ns
-ConfidenceInterval = [79.850 ns; 83.244 ns] (CI 99.9%), Margin = 1.697 ns (2.08% of Mean)
-Skewness = 0.5, Kurtosis = 2.26, MValue = 2
+CnpjBenchmarkDiagnoser.ObterCnpj: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 32.799 ns, StdErr = 0.180 ns (0.55%), N = 19, StdDev = 0.784 ns
+Min = 31.658 ns, Q1 = 32.169 ns, Median = 32.880 ns, Q3 = 33.341 ns, Max = 34.573 ns
+IQR = 1.171 ns, LowerFence = 30.412 ns, UpperFence = 35.097 ns
+ConfidenceInterval = [32.094 ns; 33.504 ns] (CI 99.9%), Margin = 0.705 ns (2.15% of Mean)
+Skewness = 0.38, Kurtosis = 2.29, MValue = 2
 -------------------- Histogram --------------------
-[77.337 ns ; 79.666 ns) | @@@@@@@@@@@@@@@@@
-[79.666 ns ; 83.072 ns) | @@@@@@@@@@@@
-[83.072 ns ; 85.829 ns) | @@@@@@@@
-[85.829 ns ; 88.191 ns) | @@@
-[88.191 ns ; 90.520 ns) | @
+[31.460 ns ; 32.224 ns) | @@@@@
+[32.224 ns ; 32.995 ns) | @@@@@@@@
+[32.995 ns ; 33.957 ns) | @@@@@
+[33.957 ns ; 34.958 ns) | @
 ---------------------------------------------------
 
-CnpjBenchmarkDiagnoser.CnpjPrimeiroDigitoInvalido: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 87.833 ns, StdErr = 0.455 ns (0.52%), N = 19, StdDev = 1.984 ns
-Min = 84.576 ns, Q1 = 86.442 ns, Median = 87.312 ns, Q3 = 89.081 ns, Max = 92.884 ns
-IQR = 2.639 ns, LowerFence = 82.483 ns, UpperFence = 93.040 ns
-ConfidenceInterval = [86.048 ns; 89.618 ns] (CI 99.9%), Margin = 1.785 ns (2.03% of Mean)
-Skewness = 0.69, Kurtosis = 3.01, MValue = 2
+CnpjBenchmarkDiagnoser.CnpjAlfanumerico: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 38.493 ns, StdErr = 0.189 ns (0.49%), N = 14, StdDev = 0.706 ns
+Min = 37.572 ns, Q1 = 38.063 ns, Median = 38.324 ns, Q3 = 38.913 ns, Max = 40.009 ns
+IQR = 0.850 ns, LowerFence = 36.789 ns, UpperFence = 40.188 ns
+ConfidenceInterval = [37.697 ns; 39.290 ns] (CI 99.9%), Margin = 0.796 ns (2.07% of Mean)
+Skewness = 0.77, Kurtosis = 2.26, MValue = 2
 -------------------- Histogram --------------------
-[83.600 ns ; 85.583 ns) | @
-[85.583 ns ; 87.535 ns) | @@@@@@@@@@
-[87.535 ns ; 90.717 ns) | @@@@@@@
-[90.717 ns ; 93.860 ns) | @
+[37.187 ns ; 38.515 ns) | @@@@@@@@@@
+[38.515 ns ; 40.393 ns) | @@@@
 ---------------------------------------------------
 
-CnpjBenchmarkDiagnoser.CnpjSegundoDigitoInvalido: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 98.340 ns, StdErr = 1.397 ns (1.42%), N = 83, StdDev = 12.730 ns
-Min = 86.619 ns, Q1 = 91.250 ns, Median = 94.367 ns, Q3 = 99.702 ns, Max = 147.105 ns
-IQR = 8.452 ns, LowerFence = 78.572 ns, UpperFence = 112.379 ns
-ConfidenceInterval = [93.571 ns; 103.109 ns] (CI 99.9%), Margin = 4.769 ns (4.85% of Mean)
-Skewness = 2.24, Kurtosis = 7.94, MValue = 2
+CnpjBenchmarkDiagnoser.CnpjSegundoDigitoInvalido: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 55.176 ns, StdErr = 0.310 ns (0.56%), N = 30, StdDev = 1.698 ns
+Min = 52.692 ns, Q1 = 53.732 ns, Median = 55.115 ns, Q3 = 56.262 ns, Max = 59.311 ns
+IQR = 2.530 ns, LowerFence = 49.938 ns, UpperFence = 60.056 ns
+ConfidenceInterval = [54.042 ns; 56.311 ns] (CI 99.9%), Margin = 1.134 ns (2.06% of Mean)
+Skewness = 0.51, Kurtosis = 2.45, MValue = 2
 -------------------- Histogram --------------------
-[ 82.789 ns ;  89.679 ns) | @@@@@@@@@@@@@
-[ 89.679 ns ;  97.340 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[ 97.340 ns ; 105.233 ns) | @@@@@@@@@@@@@@@
-[105.233 ns ; 115.002 ns) | @@@@
-[115.002 ns ; 123.441 ns) | @@
-[123.441 ns ; 131.102 ns) | @@@
-[131.102 ns ; 138.763 ns) | 
-[138.763 ns ; 141.563 ns) | 
-[141.563 ns ; 149.224 ns) | @@@
+[51.975 ns ; 53.447 ns) | @@@
+[53.447 ns ; 54.881 ns) | @@@@@@@@@@@
+[54.881 ns ; 56.645 ns) | @@@@@@@@@@@
+[56.645 ns ; 58.435 ns) | @@@@
+[58.435 ns ; 60.028 ns) | @
 ---------------------------------------------------
 
-CnpjBenchmarkDiagnoser.CnpjMaiorDoQue14Digitos: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 107.757 ns, StdErr = 1.101 ns (1.02%), N = 90, StdDev = 10.449 ns
-Min = 82.125 ns, Q1 = 101.369 ns, Median = 106.283 ns, Q3 = 111.340 ns, Max = 137.853 ns
-IQR = 9.971 ns, LowerFence = 86.412 ns, UpperFence = 126.296 ns
-ConfidenceInterval = [104.009 ns; 111.506 ns] (CI 99.9%), Margin = 3.748 ns (3.48% of Mean)
-Skewness = 0.64, Kurtosis = 3.52, MValue = 2.42
+CnpjBenchmarkDiagnoser.CnpjPrimeiroDigitoInvalido: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 55.587 ns, StdErr = 0.322 ns (0.58%), N = 60, StdDev = 2.495 ns
+Min = 51.883 ns, Q1 = 53.754 ns, Median = 55.115 ns, Q3 = 57.054 ns, Max = 61.356 ns
+IQR = 3.300 ns, LowerFence = 48.805 ns, UpperFence = 62.004 ns
+ConfidenceInterval = [54.472 ns; 56.703 ns] (CI 99.9%), Margin = 1.115 ns (2.01% of Mean)
+Skewness = 0.68, Kurtosis = 2.46, MValue = 2.29
 -------------------- Histogram --------------------
-[ 80.753 ns ;  86.874 ns) | @@
-[ 86.874 ns ;  92.605 ns) | @
-[ 92.605 ns ;  98.173 ns) | @@@@@@@@
-[ 98.173 ns ; 104.949 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@
-[104.949 ns ; 111.069 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[111.069 ns ; 118.892 ns) | @@@@@@@@@@
-[118.892 ns ; 125.468 ns) | @@@@@
-[125.468 ns ; 131.588 ns) | @@@@@@
-[131.588 ns ; 138.667 ns) | @@
+[51.047 ns ; 52.995 ns) | @@@@@@
+[52.995 ns ; 54.668 ns) | @@@@@@@@@@@@@@@@@@@@@
+[54.668 ns ; 56.462 ns) | @@@@@@@@@@@@@@@@@
+[56.462 ns ; 58.268 ns) | @@@@@@
+[58.268 ns ; 60.732 ns) | @@@@@@@@@
+[60.732 ns ; 62.192 ns) | @
 ---------------------------------------------------
 
-CnpjBenchmarkDiagnoser.CnpjValorNaoNumerico: DefaultJob
-Runtime = .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
-Mean = 151.200 ns, StdErr = 4.100 ns (2.71%), N = 95, StdDev = 39.958 ns
-Min = 106.251 ns, Q1 = 118.969 ns, Median = 137.390 ns, Q3 = 171.925 ns, Max = 261.970 ns
-IQR = 52.955 ns, LowerFence = 39.536 ns, UpperFence = 251.358 ns
-ConfidenceInterval = [137.274 ns; 165.127 ns] (CI 99.9%), Margin = 13.927 ns (9.21% of Mean)
-Skewness = 1.01, Kurtosis = 3.03, MValue = 3.16
+CnpjBenchmarkDiagnoser.CnpjMenorDoQue14Digitos: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 81.584 ns, StdErr = 0.286 ns (0.35%), N = 14, StdDev = 1.070 ns
+Min = 79.714 ns, Q1 = 80.960 ns, Median = 81.359 ns, Q3 = 82.142 ns, Max = 83.781 ns
+IQR = 1.182 ns, LowerFence = 79.188 ns, UpperFence = 83.915 ns
+ConfidenceInterval = [80.377 ns; 82.792 ns] (CI 99.9%), Margin = 1.207 ns (1.48% of Mean)
+Skewness = 0.28, Kurtosis = 2.34, MValue = 2
 -------------------- Histogram --------------------
-[ 94.757 ns ; 109.178 ns) | @@@
-[109.178 ns ; 132.166 ns) | @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-[132.166 ns ; 157.062 ns) | @@@@@@@@@@@@@@@@@@@
-[157.062 ns ; 181.870 ns) | @@@@@@@@@@@@@@@@@@
-[181.870 ns ; 190.985 ns) | 
-[190.985 ns ; 210.119 ns) | @@@
-[210.119 ns ; 233.107 ns) | @@@@@@@@@@
-[233.107 ns ; 244.847 ns) | 
-[244.847 ns ; 267.835 ns) | @@@
+[79.131 ns ; 82.314 ns) | @@@@@@@@@@@
+[82.314 ns ; 84.087 ns) | @@@
+---------------------------------------------------
+
+CnpjBenchmarkDiagnoser.CnpjMaiorDoQue14Digitos: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 82.574 ns, StdErr = 0.458 ns (0.55%), N = 32, StdDev = 2.592 ns
+Min = 78.474 ns, Q1 = 80.091 ns, Median = 82.481 ns, Q3 = 83.941 ns, Max = 88.424 ns
+IQR = 3.849 ns, LowerFence = 74.317 ns, UpperFence = 89.715 ns
+ConfidenceInterval = [80.909 ns; 84.239 ns] (CI 99.9%), Margin = 1.665 ns (2.02% of Mean)
+Skewness = 0.44, Kurtosis = 2.26, MValue = 2.62
+-------------------- Histogram --------------------
+[77.403 ns ; 79.463 ns) | @@
+[79.463 ns ; 81.606 ns) | @@@@@@@@@@@
+[81.606 ns ; 84.351 ns) | @@@@@@@@@@@@@
+[84.351 ns ; 86.401 ns) | @
+[86.401 ns ; 88.544 ns) | @@@@@
+---------------------------------------------------
+
+CnpjBenchmarkDiagnoser.CnpjValorNaoNumerico: Job-JWQWGO(Toolchain=InProcessEmitToolchain)
+Runtime = ; GC = 
+Mean = 111.838 ns, StdErr = 0.570 ns (0.51%), N = 17, StdDev = 2.350 ns
+Min = 108.099 ns, Q1 = 110.105 ns, Median = 112.253 ns, Q3 = 113.455 ns, Max = 115.354 ns
+IQR = 3.349 ns, LowerFence = 105.081 ns, UpperFence = 118.478 ns
+ConfidenceInterval = [109.550 ns; 114.127 ns] (CI 99.9%), Margin = 2.289 ns (2.05% of Mean)
+Skewness = -0.04, Kurtosis = 1.62, MValue = 2
+-------------------- Histogram --------------------
+[106.900 ns ; 110.649 ns) | @@@@@@@
+[110.649 ns ; 116.554 ns) | @@@@@@@@@@
 ---------------------------------------------------
 
 // * Summary *
 
 BenchmarkDotNet v0.15.8, Linux Manjaro Linux
-11th Gen Intel Core i5-1135G7 2.40GHz (Max: 955.30GHz), 1 CPU, 8 logical and 4 physical cores
-.NET SDK 10.0.112
-  [Host]     : .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4
-  DefaultJob : .NET 10.0.12 (10.0.12, 42.42.42.42424), X64 RyuJIT x86-64-v4
+11th Gen Intel Core i5-1135G7 2.40GHz (Max: 1,825.47GHz), 1 CPU, 8 logical and 4 physical cores
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 42.42.42.42424), X64 RyuJIT x86-64-v4
 
+Toolchain=InProcessEmitToolchain  
 
-| Method                     | Mean      | Error     | StdDev    | Median    | Rank | Gen0   | Allocated |
-|--------------------------- |----------:|----------:|----------:|----------:|-----:|-------:|----------:|
-| CnpjSemMascara             |  68.92 ns |  4.693 ns | 13.764 ns |  67.18 ns |    1 |      - |         - |
-| ObterCnpj                  |  72.07 ns |  3.251 ns |  9.586 ns |  72.74 ns |    1 |      - |         - |
-| CnpjMenorDoQue14Digitos    |  81.55 ns |  1.697 ns |  3.060 ns |  81.37 ns |    2 | 0.0324 |     136 B |
-| CnpjPrimeiroDigitoInvalido |  87.83 ns |  1.785 ns |  1.984 ns |  87.31 ns |    3 | 0.0229 |      96 B |
-| CnpjSegundoDigitoInvalido  |  98.34 ns |  4.769 ns | 12.730 ns |  94.37 ns |    4 | 0.0229 |      96 B |
-| CnpjMaiorDoQue14Digitos    | 107.76 ns |  3.748 ns | 10.449 ns | 106.28 ns |    5 | 0.0324 |     136 B |
-| CnpjValorNaoNumerico       | 151.20 ns | 13.927 ns | 39.958 ns | 137.39 ns |    6 | 0.0591 |     248 B |
-
-// * Warnings *
-MultimodalDistribution
-  CnpjBenchmarkDiagnoser.ObterCnpj: Default            -> It seems that the distribution is bimodal (mValue = 3.27)
-  CnpjBenchmarkDiagnoser.CnpjValorNaoNumerico: Default -> It seems that the distribution can have several modes (mValue = 3.16)
+| Method                     | Mean      | Error    | StdDev   | Rank | Gen0   | Allocated |
+|--------------------------- |----------:|---------:|---------:|-----:|-------:|----------:|
+| CnpjSemMascara             |  29.19 ns | 0.628 ns | 0.557 ns |    1 |      - |         - |
+| CnpjAlfanumericoSemMascara |  31.82 ns | 0.672 ns | 0.628 ns |    2 |      - |         - |
+| ObterCnpj                  |  32.80 ns | 0.705 ns | 0.784 ns |    2 |      - |         - |
+| CnpjAlfanumerico           |  38.49 ns | 0.796 ns | 0.706 ns |    3 |      - |         - |
+| CnpjSegundoDigitoInvalido  |  55.18 ns | 1.134 ns | 1.698 ns |    4 | 0.0229 |      96 B |
+| CnpjPrimeiroDigitoInvalido |  55.59 ns | 1.115 ns | 2.495 ns |    4 | 0.0229 |      96 B |
+| CnpjMenorDoQue14Digitos    |  81.58 ns | 1.207 ns | 1.070 ns |    5 | 0.0324 |     136 B |
+| CnpjMaiorDoQue14Digitos    |  82.57 ns | 1.665 ns | 2.592 ns |    5 | 0.0324 |     136 B |
+| CnpjValorNaoNumerico       | 111.84 ns | 2.289 ns | 2.350 ns |    6 | 0.0688 |     288 B |
 
 // * Hints *
 Outliers
-  CnpjBenchmarkDiagnoser.CnpjSemMascara: Default             -> 1 outlier  was  removed (115.47 ns)
-  CnpjBenchmarkDiagnoser.CnpjMenorDoQue14Digitos: Default    -> 1 outlier  was  removed (98.56 ns)
-  CnpjBenchmarkDiagnoser.CnpjPrimeiroDigitoInvalido: Default -> 2 outliers were removed (106.02 ns, 110.77 ns)
-  CnpjBenchmarkDiagnoser.CnpjSegundoDigitoInvalido: Default  -> 17 outliers were removed (152.16 ns..229.80 ns)
-  CnpjBenchmarkDiagnoser.CnpjMaiorDoQue14Digitos: Default    -> 10 outliers were removed (145.47 ns..186.29 ns)
-  CnpjBenchmarkDiagnoser.CnpjValorNaoNumerico: Default       -> 5 outliers were removed (274.81 ns..429.79 ns)
+  CnpjBenchmarkDiagnoser.CnpjSemMascara: Toolchain=InProcessEmitToolchain             -> 1 outlier  was  removed (34.76 ns)
+  CnpjBenchmarkDiagnoser.ObterCnpj: Toolchain=InProcessEmitToolchain                  -> 3 outliers were removed (40.56 ns..42.62 ns)
+  CnpjBenchmarkDiagnoser.CnpjAlfanumerico: Toolchain=InProcessEmitToolchain           -> 2 outliers were removed (44.11 ns, 45.62 ns)
+  CnpjBenchmarkDiagnoser.CnpjPrimeiroDigitoInvalido: Toolchain=InProcessEmitToolchain -> 3 outliers were removed (65.37 ns..66.42 ns)
+  CnpjBenchmarkDiagnoser.CnpjMenorDoQue14Digitos: Toolchain=InProcessEmitToolchain    -> 3 outliers were removed (88.61 ns..93.29 ns)
+  CnpjBenchmarkDiagnoser.CnpjValorNaoNumerico: Toolchain=InProcessEmitToolchain       -> 1 outlier  was  removed (134.05 ns)
 
 // * Legends *
   Mean      : Arithmetic mean of all measurements
   Error     : Half of 99.9% confidence interval
   StdDev    : Standard deviation of all measurements
-  Median    : Value separating the higher half of all measurements (50th percentile)
   Rank      : Relative position of current benchmark mean among all benchmarks (Arabic style)
   Gen0      : GC Generation 0 collects per 1000 operations
   Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
   1 ns      : 1 Nanosecond (0.000000001 sec)
 
-// * Benchmark local (1.000.000 de iterações) *
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:04:05 (245.12 sec), executed benchmarks: 9
+
+Global total time: 00:04:05 (245.2 sec), executed benchmarks: 9
+// * Artifacts cleanup *
+Artifacts cleanup is finished
 Cnpj:
 Quantidade de cnpjs 1000000
-Tempo execução: 1219ms
+Tempo execução: 47ms
 GC geração 2 - 0
 GC geração 1 - 0
 GC geração 0 - 0
-09/11/2026 08:42:50
+27/12/2026 20:38:33
 
 Cpf:
 Quantidade de cpfs 1000000
-Tempo execução: 321ms
+Tempo execução: 66ms
 GC geração 2 - 0
 GC geração 1 - 0
 GC geração 0 - 0
-09/11/2026 08:42:50
+27/12/2026 20:38:33
 
 ```
