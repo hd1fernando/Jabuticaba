@@ -6,23 +6,60 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
 
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Setup .NET
-      uses: actions/setup-dotnet@v4
+      uses: actions/setup-dotnet@v6
       with:
-        dotnet-version: '10.0.x'
+        dotnet-version: |
+          10.0.x
+          11.0.x
     - name: Restore dependencies
       run: dotnet restore test/JabuticabaTests/
     - name: Build
       run: dotnet build --no-restore -c Release src/Jabuticaba/
     - name: Test
       run: dotnet test --no-restore -c Release --verbosity normal test/JabuticabaTests/
-    - name: Publish Nuget Package
+    - name: Upload Nuget Package
       if: github.event_name == 'push'
-      run: dotnet nuget push src/Jabuticaba/bin/Release/*.nupkg --api-key ${{ secrets.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json --skip-duplicate
+      uses: actions/upload-artifact@v7
+      with:
+        name: nuget
+        path: src/Jabuticaba/bin/Release/*.nupkg
+        if-no-files-found: error
+
+  publish:
+
+    # Publica o mesmo pacote que passou nos testes, usando o Trusted Publishing do nuget.org.
+    # A política no nuget.org depende do nome deste arquivo (release.yml).
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+
+    steps:
+    - name: Download Nuget Package
+      uses: actions/download-artifact@v8
+      with:
+        name: nuget
+        path: pacote
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v6
+      with:
+        dotnet-version: '11.0.x'
+    - name: NuGet login
+      id: login
+      uses: NuGet/login@v1
+      with:
+        user: Hd1Fernando
+    - name: Publish Nuget Package
+      run: dotnet nuget push "pacote/*.nupkg" --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json --skip-duplicate

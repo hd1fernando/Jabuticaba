@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Usado por validar.sh, que informa PastaAntes e PastaDepois. Não faz parte da solution. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
+    <Reference Include="JabuticabaAntes" HintPath="$(PastaAntes)/JabuticabaAntes.dll" Aliases="antes" />
+    <Reference Include="JabuticabaDepois" HintPath="$(PastaDepois)/JabuticabaDepois.dll" Aliases="depois" />
+  </ItemGroup>
+
+</Project>

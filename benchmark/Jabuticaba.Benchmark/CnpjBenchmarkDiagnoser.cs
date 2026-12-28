@@ -22,6 +22,18 @@ namespace Jabuticaba.Benchmark
         }
 
         [Benchmark]
+        public void CnpjAlfanumerico()
+        {
+            Cnpj cnpj = "12.ABC.345/01DE-35";
+        }
+
+        [Benchmark]
+        public void CnpjAlfanumericoSemMascara()
+        {
+            Cnpj cnpj = "12ABC34501DE35";
+        }
+
+        [Benchmark]
         public void CnpjValorNaoNumerico()
         {
             Cnpj cnpj = "2.055.097/0001-6a";

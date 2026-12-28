@@ -29,6 +29,8 @@
 
 [Regra de validação para CPF e CNPJ](https://souforce.cloud/regra-de-validacao-para-cpf-e-cnpj/)
 
+[Receita Federal - Documentos técnicos do CNPJ (cálculo do dígito verificador alfanumérico)](https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos/cnpj)
+
 [Correios - Estrutura do CEP](https://www.correios.com.br/enviar-e-receber/ferramentas/cep/estrutura-do-cep)
 
 [Anatel - Plano de Numeração Brasileiro ](https://antigo.anatel.gov.br/setorregulado/index.php?option=com_content&view=article&id=321&Itemid=409)
